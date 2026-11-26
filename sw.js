@@ -1,4 +1,4 @@
-const CACHE = 'geomission-v33';
+const CACHE = 'geomission-v34';
 const LOCAL_ASSETS = [
   './leaflet.min.css',
   './leaflet.min.js',
